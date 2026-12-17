@@ -1,0 +1,4 @@
+index=windows_security Id=4625
+| bin _time span=5m
+| stats count AS failed_attempts by _time host
+| where failed_attempts >= 3
